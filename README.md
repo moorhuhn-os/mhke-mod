@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="Packages/org.mhkose.mod.mhke/UI/logo.png" width="240" alt="">
+  <img src="Packages/org.mhos.mod.mhke/UI/logo.png" width="240" alt="">
 </p>
 
 <h1 align="center">Moorhuhn Kart Extra</h1>
 
 <p align="center">
-  The tracks and karts of Moorhuhn Kart Extra for <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
+  The tracks and karts of Moorhuhn Kart Extra for <a href="https://github.com/moorhuhn-os/mh-os">Moorhuhn: Open Source</a>.
 </p>
 
 ## Installation
@@ -14,7 +14,7 @@ Open Mods in the game, choose Download next to Moorhuhn Kart Extra, then Apply.
 
 ## Development
 
-The [modding documentation](https://mhk-os.github.io/mhk-os/) explains how to set up Unity and build the mod.
+The [modding documentation](https://moorhuhn-os.github.io/mh-os/) explains how to set up Unity and build the mod.
 
 ## License
 
